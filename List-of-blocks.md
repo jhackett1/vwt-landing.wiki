@@ -14,7 +14,6 @@ A tall section intended to make a big impression. Goes best at the top of a page
       secondaryCtaLink="#"
       secondaryCtaText="Whitepaper"
       >
-        <p>Insert your own HTML here</p>
     </Hero>
 ```
 
