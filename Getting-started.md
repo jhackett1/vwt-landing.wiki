@@ -2,7 +2,7 @@
 
 It's powered by React and the Gatsby static site generator.
 
-You can supply content by editing [JSX](https://reactjs.org/docs/introducing-jsx.html) and alter the look and feel of the site with [SASS](https://sass-lang.com/ variables.
+You can supply content by editing [JSX](https://reactjs.org/docs/introducing-jsx.html) and alter the look and feel of the site with [SASS](https://sass-lang.com/) variables.
 
 You will end up with static HTML, CSS and JS files, which can be made available online with any low-cost (or even free) web host.
 
@@ -18,8 +18,8 @@ Hosting
 
 This templating system will build everything into the `/public` folder. You can host the contents of this for free on Github Pages, Netlify, or pass them to a client to use on their own hosting.
 
-Getting started
-==============
+Creating and editing pages
+=========================
 
 To build or edit a landing page, you'll need to start a development server, and then make changes to at least one of four files.
 
