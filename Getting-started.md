@@ -16,12 +16,16 @@ To develop with this system, you need the following:
 Hosting
 =======
 
-This templating system will build everything into the `/public` folder. You can host the contents of this for free on Github Pages, Netlify, or pass them to a client to use on their own hosting.
+Everything will be built into the `/public` folder.
+
+You can host the contents of this for free on Github Pages, Netlify, or pass them to a client to use on their own hosting.
 
 Creating and editing pages
 =========================
 
-To build or edit a landing page, you'll need to start a development server, and then make changes to at least one of four files.
+To build or edit a landing page, you'll need to start a development server.
+
+Do this with the command `gatsby develop`.
 
 The only files you need to edit are in `/src/pages`. There are four files in there:
 
@@ -30,3 +34,4 @@ The only files you need to edit are in `/src/pages`. There are four files in the
 * `variables.sass` defines the colour scheme and other presentational aspects of your site
 * `custom.sass` allows you to customise how the site looks by writing your own SASS
 
+When you're happy with your changes, run `gatsby build` to produce the final `/public` folder.
