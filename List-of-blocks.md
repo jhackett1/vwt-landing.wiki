@@ -6,11 +6,11 @@ Hero
 A tall section with 
 
 ### Props
-* **id** string,
-* **headline** string (required),
-* **strapline** string,
-* **mainCtaText** string,
-* **mainCtaLink** string,
-* **secondaryCtaText** string,
-* **secondaryCtaLink** string,
-* **background** string
+* **id** (string),
+* **headline** (string, required),
+* **strapline** (string),
+* **mainCtaText** (string),
+* **mainCtaLink** (string),
+* **secondaryCtaText** (string),
+* **secondaryCtaLink** (string),
+* **background** (string)
