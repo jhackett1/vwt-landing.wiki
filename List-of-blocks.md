@@ -5,6 +5,20 @@ Hero
 
 A tall section with 
 
+```
+    <Hero
+      headline="The Future of Online Gaming"
+      strapline="Varius World Tech ICO"
+      mainCtaLink="#"
+      mainCtaText="Buy tokens"
+      secondaryCtaLink="#"
+      secondaryCtaText="Whitepaper"
+
+      >
+        <img className="animated-ring" src={animatedRing}/>
+    </Hero>
+```
+
 ### Props
 * **id** (string),
 * **headline** (string, required),
