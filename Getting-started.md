@@ -34,4 +34,6 @@ The only files you need to edit are in `/src/pages`. There are four files in the
 * `variables.sass` defines the colour scheme and other presentational aspects of your site
 * `custom.sass` allows you to customise how the site looks by writing your own SASS
 
+This system offers fifteen blocks - reusable layout elements you can place in any order and insert your own content into by editing `index.js`. [See available blocks and how to use them](https://github.com/jhackett1/vwt-landing/wiki/List-of-blocks).
+
 When you're happy with your changes, run `gatsby build` to produce the final `/public` folder.
