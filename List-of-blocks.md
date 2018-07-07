@@ -5,6 +5,7 @@ Hero
 
 A tall section intended to make a big impression. Goes best at the top of a page.
 
+### Example
 ```
     <Hero
       headline="The Future of Online Gaming"
