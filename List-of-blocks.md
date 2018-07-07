@@ -3,7 +3,7 @@ This templating system offers fifteen blocks - reusable layout elements you can 
 Hero
 ===
 
-A tall section intended to make a big impression. Goes best at the top of a page.
+A tall section with a colour background, intended to make a big impression. Goes best at the top of a page.
 
 ### Example
 ```
@@ -25,5 +25,4 @@ A tall section intended to make a big impression. Goes best at the top of a page
 * **mainCtaText** (string),
 * **mainCtaLink** (string),
 * **secondaryCtaText** (string),
-* **secondaryCtaLink** (string),
-* **background** (string)
+* **secondaryCtaLink** (string)
