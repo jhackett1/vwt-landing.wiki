@@ -29,11 +29,11 @@ Do this with the command `gatsby develop`.
 
 The only files you need to edit are in `/src/pages`. There are four files in there:
 
-* `index.js` defines the layout and content of your landing page
+* `index.js` defines the layout and content of your landing page. [See how to edit this](https://github.com/jhackett1/vwt-landing/wiki/List-of-blocks).
 * `config.js` defines the site title, Google Analytics tracking ID and other low-level configuration
 * `variables.sass` defines the colour scheme and other presentational aspects of your site
 * `custom.sass` allows you to customise how the site looks by writing your own SASS
 
-This system offers fifteen blocks - reusable layout elements you can place in any order and insert your own content into by editing `index.js`. [See available blocks and how to use them](https://github.com/jhackett1/vwt-landing/wiki/List-of-blocks).
+This system offers fifteen blocks - reusable layout elements you can place in any order and insert your own content into by editing `index.js`.
 
 When you're happy with your changes, run `gatsby build` to produce the final `/public` folder.
