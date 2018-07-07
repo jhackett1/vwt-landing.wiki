@@ -25,7 +25,9 @@ Creating and editing pages
 
 To build or edit a landing page, you'll need to start a development server.
 
-Do this with the command `gatsby develop`.
+Do this with the command 
+
+```gatsby develop```
 
 The only files you need to edit are in `/src/pages`. There are four files in there:
 
@@ -36,7 +38,9 @@ The only files you need to edit are in `/src/pages`. There are four files in the
 
 This system offers fifteen blocks - reusable layout elements you can place in any order and insert your own content into by editing `index.js`.
 
-When you're happy with your changes, run `gatsby build` to produce the final `/public` folder.
+When you're happy with your changes, produce the final `/public` folder by running
+
+```gatsby build```
 
 Static assets
 =============
