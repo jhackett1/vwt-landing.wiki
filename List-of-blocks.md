@@ -3,7 +3,7 @@ This templating system offers fifteen blocks - reusable layout elements you can 
 Hero
 ===
 
-A tall section with 
+A tall section intended to make a big impression. Goes best at the top of a page.
 
 ```
     <Hero
@@ -13,9 +13,8 @@ A tall section with
       mainCtaText="Buy tokens"
       secondaryCtaLink="#"
       secondaryCtaText="Whitepaper"
-
       >
-        <img className="animated-ring" src={animatedRing}/>
+        <p>Insert your own HTML here</p>
     </Hero>
 ```
 
