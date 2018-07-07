@@ -1,4 +1,4 @@
-**This is a templating system intended for rapid development of landing pages.**
+**This is a templating system for rapid building landing pages.**
 
 It's powered by React and the Gatsby static site generator.
 
@@ -37,3 +37,10 @@ The only files you need to edit are in `/src/pages`. There are four files in the
 This system offers fifteen blocks - reusable layout elements you can place in any order and insert your own content into by editing `index.js`.
 
 When you're happy with your changes, run `gatsby build` to produce the final `/public` folder.
+
+Static assets
+=============
+
+You may want to host static assets on a site, particularly images and documents. Place these files into the `/static` folder. They will be copied across to the final build.
+
+If you place `test.pdf` into the folder, it will eventually be available at the URL `/test.pdf`.
