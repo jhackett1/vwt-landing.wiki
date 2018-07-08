@@ -25,7 +25,7 @@ Creating and editing pages
 
 To build or edit a landing page, you'll need to start a development server.
 
-Do this with the command 
+Do this with the command:
 
 ```gatsby develop```
 
@@ -38,9 +38,27 @@ The only files you need to edit are in `/src/pages`. There are four files in the
 
 This system offers fifteen blocks - reusable layout elements you can place in any order and insert your own content into by editing `index.js`.
 
-When you're happy with your changes, produce the final `/public` folder by running
+When you're happy with your changes, produce the final `/public` folder by running:
 
 ```gatsby build```
+
+Optionally, you can undo Gatsby's minification of the HTML and CSS by running the command:
+
+```npm run beautify```
+
+Or to build and beautify at the same time:
+
+```gatsby build; npm run beautify```
+
+This will make it easier for someone to understand and make minor edits to the generated output later. Note that this will increase the size of the final website and lead to slower load times for users.**
+
+Blocks
+======
+
+This templating system offers fifteen blocks - reusable layout elements you can insert your own content into and place in any order. You can use as many or as few as you like.
+
+You can import and use blocks by writing JSX in the /src/index.js file.
+
 
 Static assets
 =============
